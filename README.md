@@ -1,37 +1,45 @@
 # Robot Movement Simulator
 
-A browser-based Three.js robot simulation with a simple instruction language.
+A small browser-based Three.js robot simulator. This project is still in progress.
 
-> **Work in progress:** this project is still in its first development stage. Core movement, parsing, execution, and UI features are implemented, but it is not yet feature-complete.
+Write a simple program in the code panel, run it, and watch a rectangular robot move in the 3D scene.
 
-## Features
+## Commands
 
-- Three.js simulation viewport
-- Rectangle-based robot abstraction
-- Basic forward, backward, turn, wait, repeat, and home commands
-- Lexer, parser, and compiler
-- Animated instruction execution
-- Run, pause, resume, stop, and reset controls
-- Example programs and execution speed controls
-- Live position and heading telemetry
+```text
+FORWARD 2
+BACKWARD 1
+TURN LEFT 90
+TURN RIGHT 45
+WAIT 1
+HOME
+
+REPEAT 4 {
+    FORWARD 2
+    TURN RIGHT 90
+}
+```
 
 ## Run locally
 
-```powers
+```bash
 npm install
 npm run dev
 ```
 
 Open `http://localhost:5173/`.
 
-## Test
+## Check the project
 
-```powers
+```bash
 npm test
-```
-
-## Build
-
-```powers
 npm run build
 ```
+
+## Current features
+
+- Three.js 3D scene and robot view
+- Forward, backward, turn, wait, repeat, and home commands
+- Lexer, parser, compiler, and animated executor
+- Run, pause, stop, and reset controls
+- Example programs and speed options
