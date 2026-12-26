@@ -4,6 +4,8 @@ A small browser-based Three.js robot simulator. This project is still in progres
 
 Write a simple program in the code panel, run it, and watch a rectangular robot move in the 3D scene.
 
+<img width="2516" height="1306" alt="image" src="https://github.com/user-attachments/assets/167af95a-5d80-44b4-a2fb-4cf5a031dc62" />
+
 ## Commands
 
 ```text
